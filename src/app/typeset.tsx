@@ -22,6 +22,8 @@ const NARROW = { maxRun: 22, minTail: 12 };
 // Longest first, so "Mission District" wins over shorter overlaps.
 const NAMES = [
   'Consumer Auto Body',
+  'City and County of San Francisco',
+  'California Government Code',
   'California Insurance Code',
   'California Vehicle Code',
   'San Francisco',

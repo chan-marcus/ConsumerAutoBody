@@ -239,6 +239,89 @@ export const POSTS: Post[] = [
     services: ['auto-glass'],
     sources: [['San Francisco Police Department: police reports', 'https://www.sanfranciscopolice.org/reports']],
   },
+  {
+    slug: 'muni-city-vehicle-hit-your-car-san-francisco',
+    title: 'Muni Bus or City Vehicle Hit Your Car? Filing a Claim',
+    description:
+      'If a Muni bus or other San Francisco city vehicle damages your car, you file a claim with the City within six months. How to file it and what comes next.',
+    h1: 'A Muni Bus or City Vehicle Hit Your Car in San Francisco. Now What?',
+    card: 'You file a claim with the City, not an insurer, and the deadline is six months.',
+    date: '2026-12-02',
+    lead: 'When a Muni bus or another San Francisco city vehicle hits your car, there’s no other driver’s insurance company to call. You file a claim with the City itself, and for damage to your car California law gives you six months to do it.',
+    sections: [
+      {
+        heading: 'Who pays when a city vehicle hits you',
+        body: [
+          'California Vehicle Code section 17001 makes a public agency liable for damage caused when one of its employees drives negligently on the job. The SFMTA, which runs Muni, is a department of the City and County of San Francisco, so a claim over a Muni bus goes to the City.',
+          'The same goes for most other city vehicles, from work trucks to police cars. State law sets firm deadlines for these claims, and the City can turn down a late one as time-barred.',
+        ],
+      },
+      {
+        heading: 'The deadline is six months',
+        body: [
+          'Section 911.2 of the California Government Code gives you six months from the accident to present a claim for damage to your car or for an injury. Claims for some other kinds of loss, such as damage to a building or land, get one year.',
+          'If you miss the six months, section 911.4 lets you ask the City for permission to file late, within one year of the accident and with a reason for the delay. The City can say no, so treat six months as the real deadline and file well before it.',
+        ],
+      },
+      {
+        heading: 'At the scene',
+        list: [
+          'Call 911 if anyone is hurt. Otherwise call the SFPD non-emergency line at (415) 553-0123 and ask for a report number.',
+          'Write down the bus or vehicle number, the Muni route, the time and the exact location of the crash.',
+          'Get the driver’s name, and the names and phone numbers of any witnesses or passengers who saw it happen.',
+          'Photograph the damage, both vehicles and the street before anything is moved.',
+          'File the DMV’s SR-1 report within 10 days if anyone was hurt or the damage to any one person’s property is over $1,000.',
+        ],
+      },
+      {
+        heading: 'Filing the claim',
+        steps: [
+          ['Get the form', 'Use the City’s claim form for injury, property damage or loss, linked from the File a claim page on sf.gov. Follow the instructions on the back of the form.'],
+          ['Back it up', 'Attach copies of your photos, the police report number and a written repair estimate, so the claim has a clear dollar figure.'],
+          ['Mail or deliver it', 'The City doesn’t accept claims by email or fax. Mail or hand deliver the original to the address on the form, and keep a copy and proof of the date.'],
+          ['Keep your claim number', 'The City sends a letter with a claim number once it starts processing. Use that number whenever you ask about the claim.'],
+        ],
+      },
+      {
+        heading: 'What happens next',
+        body: [
+          'Under section 912.4 the City has 45 days to act on your claim, and if it doesn’t act in that time the law treats the claim as rejected. Along the way it may ask you for more information, deny the claim or make you a settlement offer.',
+          'If the City sends a written denial, section 945.6 generally gives you six months from that notice to file a lawsuit. Without a written notice, the limit is two years from the accident. If it comes to that, talk with a lawyer.',
+          'While the claim is pending, ask your insurance agent whether your own collision coverage can pay for the repair sooner.',
+        ],
+      },
+    ],
+    services: ['collision-repair', 'bumper-repair'],
+    sources: [
+      [
+        'California Vehicle Code section 17001',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17001',
+      ],
+      [
+        'California Government Code section 911.2',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.2',
+      ],
+      [
+        'California Government Code section 911.4',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.4',
+      ],
+      [
+        'California Government Code section 912.4',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=912.4',
+      ],
+      [
+        'California Government Code section 945.6',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=945.6',
+      ],
+      ['SF.gov: File a claim', 'https://www.sf.gov/cityattorney-file-claim'],
+      ['SFMTA: About the SFMTA', 'https://www.sfmta.com/about-sfmta'],
+      [
+        'California Vehicle Code section 16000',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16000',
+      ],
+      ['San Francisco Police Department: police reports', 'https://www.sanfranciscopolice.org/reports'],
+    ],
+  },
 ];
 
 export const postPath = (p: Post) => `/blog/${p.slug}/`;
