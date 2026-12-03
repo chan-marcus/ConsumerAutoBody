@@ -23,6 +23,8 @@ const NARROW = { maxRun: 22, minTail: 12 };
 const NAMES = [
   'Consumer Auto Body',
   'City and County of San Francisco',
+  'Department of General Services',
+  'Business and Professions Code',
   'California Government Code',
   'California Insurance Code',
   'California Vehicle Code',

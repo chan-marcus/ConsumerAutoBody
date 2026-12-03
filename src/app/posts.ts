@@ -322,6 +322,145 @@ export const POSTS: Post[] = [
       ['San Francisco Police Department: police reports', 'https://www.sanfranciscopolice.org/reports'],
     ],
   },
+  {
+    slug: 'pothole-damage-claim-san-francisco',
+    title: 'Pothole Damaged Your Car in San Francisco? Filing a Claim',
+    description:
+      'A San Francisco pothole bent a wheel or cracked a bumper? Report it to 311, then file a claim with the City within six months. Here’s how it works.',
+    h1: 'A Pothole Damaged Your Car in San Francisco. Can the City Pay?',
+    card: 'Report it to 311, document everything, and file a claim with the City within six months.',
+    date: '2026-12-03',
+    lead: 'One hard hit on a pothole can bend a wheel, ruin a tire or crack a bumper cover. If it happened on a San Francisco city street, you can report the hole and file a claim with the City, and you have six months to do it.',
+    sections: [
+      {
+        heading: 'Report the pothole first',
+        body: [
+          'Report it online, on the SF311 mobile app or by calling 311, with the street address and the nearest cross street. A photo helps the crew find it, and 311 gives you a tracking number for the report.',
+          'Public Works repairs potholes on city streets. When another agency or a private utility is responsible, such as for a bad patch over a utility trench, Public Works passes the report along.',
+        ],
+      },
+      {
+        heading: 'When the City has to pay',
+        body: [
+          'Under section 835 of the California Government Code, a public agency is liable for damage caused by a dangerous condition of its property in two situations. One of its employees created the condition, or the agency knew about it, or should have, in time to fix it.',
+          'Section 835.2 says an agency should have known when a hazard was obvious and had been there long enough that a reasonable inspection would have found it. A pothole that opened overnight is a harder claim than one drivers have dodged for weeks, which is why earlier reports can matter.',
+        ],
+      },
+      {
+        heading: 'Document it before you leave',
+        list: [
+          'Photograph the pothole with something for scale, plus a street sign or address so the location is clear.',
+          'Photograph the damage to your wheel, tire, bumper or the underside of the car.',
+          'Write down the date, the time, the lane you were in and the direction you were driving.',
+          'Get the names and phone numbers of any witnesses who saw the hit.',
+          'Keep the receipts for a new tire or anything else you had to pay for because of it.',
+        ],
+      },
+      {
+        heading: 'Filing the claim',
+        steps: [
+          ['Mind the deadline', 'Section 911.2 gives you six months from the day of the damage to present a claim for damage to your car. Claims for damage to land or buildings get one year.'],
+          ['Get the form', 'Use the City’s claim form for injury, property damage or loss, from the File a claim page on sf.gov. Follow the instructions printed on the back.'],
+          ['Back it up', 'Attach your photos, the 311 tracking number and a written repair estimate, so the claim names a clear dollar figure.'],
+          ['Mail or deliver it', 'The City doesn’t take claims by email or fax. Mail or hand deliver the original to the address on the form, and keep a copy for yourself.'],
+        ],
+      },
+      {
+        heading: 'After you file',
+        body: [
+          'The City sends a letter with your claim number, then allows up to 45 days to investigate. It may ask for more information, deny the claim or make you a settlement offer. A denial tells you your deadline to sue.',
+          'If the road belongs to the state instead of the City, the claim goes to the state. Section 905.2 sends claims against the state to the Department of General Services.',
+          'While the claim is pending, ask your insurance agent whether your own collision coverage can pay for the repair sooner.',
+        ],
+      },
+    ],
+    services: ['bumper-repair', 'collision-repair'],
+    sources: [
+      ['SF.gov: Report pothole and street issues', 'https://www.sf.gov/report-pothole-and-street-issues'],
+      ['San Francisco Public Works: Potholes', 'https://sfpublicworks.org/services/potholes'],
+      [
+        'California Government Code section 835',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=835',
+      ],
+      [
+        'California Government Code section 835.2',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=835.2',
+      ],
+      [
+        'California Government Code section 911.2',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.2',
+      ],
+      [
+        'California Government Code section 905.2',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=905.2',
+      ],
+      ['SF.gov: File a claim', 'https://www.sf.gov/cityattorney-file-claim'],
+    ],
+  },
+  {
+    slug: 'how-to-read-body-shop-estimate',
+    title: 'How to Read a Body Shop Estimate in California',
+    description:
+      'Labor hours, refinish, parts types and supplements: what each line on a body shop estimate means, and what California law says it has to include.',
+    h1: 'How to Read a Body Shop Estimate',
+    card: 'What the labor, paint and parts lines mean, and what California law requires.',
+    date: '2026-12-03',
+    lead: 'A body shop estimate can run to several pages of part numbers, abbreviations and hours. Once you know how it’s laid out, it tells you exactly what the shop plans to fix and how.',
+    sections: [
+      {
+        heading: 'What California law requires',
+        body: [
+          'Under section 9884.9 of the Business and Professions Code, a repair shop has to give you a written estimate for parts and labor, and it can’t start work until you authorize it. It also can’t charge more than the estimate unless you agree to the increase before the extra work is done.',
+          'If you approve an increase by phone, the shop has to note the date, the time, who approved it and the added cost on the work order. When the job is done, section 9884.8 requires an invoice that lists labor and parts separately and says whether any parts are used, rebuilt or reconditioned.',
+        ],
+      },
+      {
+        heading: 'The labor lines',
+        body: ['Labor is listed in hours, and the shop’s hourly rate is applied to the total. Most estimates split it into a few kinds:'],
+        list: [
+          'Body labor covers removing, repairing or replacing damaged panels.',
+          'Refinish labor covers preparing and painting the repaired or new parts.',
+          'Frame labor covers measuring and straightening the structure underneath.',
+          'Mechanical labor covers parts like the suspension, cooling system or wheels.',
+        ],
+        after: [
+          'Each line also names an operation. Repair means fixing the original part and replace means a new one. R&I, for remove and install, means taking a part off to reach the damage and putting it back.',
+        ],
+      },
+      {
+        heading: 'Where the parts come from',
+        body: [
+          'Every part on the estimate should say what kind it is. OEM parts are made by or for your car’s manufacturer, and aftermarket parts come from other companies. Used parts come off another car, and some estimates call them LKQ, for like kind and quality.',
+          'For crash parts like bumpers, fenders and hoods, section 9884.8 requires the final invoice to say whether each one is OEM or aftermarket. If you want a different type than the estimate shows, ask before the work starts, and check what your policy will cover.',
+        ],
+      },
+      {
+        heading: 'Paint and materials',
+        body: [
+          'Refinish hours cover the painting itself, and you may see separate lines for clear coat and for blending. Blending means tinting the new paint into the panels next to a repair, so the color matches in any light.',
+          'A paint and materials line covers what gets used up on the job, like primer, paint, sandpaper and masking. It’s often calculated from the refinish hours instead of being itemized one product at a time.',
+        ],
+      },
+      {
+        heading: 'Why estimates change',
+        body: [
+          'An estimate written before the car comes apart can only cover the damage you can see. Once the bumper and panels come off, shops often find bent brackets, cracked mounts or other hidden damage.',
+          'When that happens, the shop writes a supplement, an added estimate for the new work. On an insurance claim it goes to the adjuster with photos. Either way, the shop needs your consent before it charges you more than the original estimate.',
+        ],
+      },
+    ],
+    services: ['collision-repair', 'auto-painting'],
+    sources: [
+      [
+        'California Business and Professions Code section 9884.9',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=9884.9',
+      ],
+      [
+        'California Business and Professions Code section 9884.8',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=9884.8',
+      ],
+    ],
+  },
 ];
 
 export const postPath = (p: Post) => `/blog/${p.slug}/`;
