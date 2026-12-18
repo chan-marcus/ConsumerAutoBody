@@ -32,7 +32,7 @@ export function Header() {
                 </div>
                 <div className="flex gap-2 items-center border-l border-neutral-600 pl-2">
                   <a
-                    href="https://www.yelp.com/biz/consumer-auto-body-repair-san-francisco-3"
+                    href={BUSINESS.yelpReviewUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center hover:opacity-80 transition-opacity"

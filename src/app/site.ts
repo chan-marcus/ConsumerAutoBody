@@ -16,6 +16,8 @@ export const BUSINESS = {
   yelpUrl: 'https://www.yelp.com/biz/consumer-auto-body-repair-san-francisco-3',
   /** The Business Profile on Google Maps (listed there as "Consumer Auto Body Inc"). */
   googleUrl: 'https://maps.google.com/?cid=3858838765820325903',
+  /** Opens Yelp's "write a review" form for the business. */
+  yelpReviewUrl: 'https://www.yelp.com/writeareview/biz/Iq6U75cTIMBm7LQKZOWibg',
   /** Opens Google's "write a review" box for the profile. Text it to customers after a repair. */
   googleReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJheoTMzx-j4ARDzA6mmlZjTU',
 };

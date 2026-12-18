@@ -68,7 +68,7 @@ export function Footer() {
               <h4 className="font-bold mb-3 text-center md:text-left">Review Us</h4>
               <div className="flex gap-4 justify-center md:justify-start">
                 <a
-                  href="https://www.yelp.com/biz/consumer-auto-body-repair-san-francisco-3"
+                  href={BUSINESS.yelpReviewUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 px-4 py-2 bg-neutral-800 hover:bg-neutral-700 rounded transition-colors w-24"

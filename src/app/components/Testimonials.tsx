@@ -62,16 +62,15 @@ export function Testimonials({ standalone = false }: { standalone?: boolean }) {
               <ArrowRight className="w-5 h-5" />
             </a>
           )}
-          {standalone && (
-            <a
-              href={reviewUrl('Yelp')}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-white border border-neutral-300 hover:border-cyan-500 hover:text-cyan-700 transition-colors px-6 py-3 rounded-lg font-semibold shadow-sm whitespace-nowrap"
-            >
-              Read all reviews on Yelp
-            </a>
-          )}
+          <a
+            href={BUSINESS.yelpReviewUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-white border border-neutral-300 hover:border-cyan-500 hover:text-cyan-700 transition-colors px-6 py-3 rounded-lg font-semibold shadow-sm whitespace-nowrap"
+          >
+            <Star className="w-5 h-5 text-yellow-500 fill-yellow-500" />
+            Review us on Yelp
+          </a>
           <a
             href={BUSINESS.googleReviewUrl}
             target="_blank"
