@@ -2,7 +2,7 @@ import { Star, Quote } from 'lucide-react';
 import { T } from '../typeset';
 import { BUSINESS } from '../site';
 
-export function Testimonials() {
+export function Testimonials({ standalone = false }: { standalone?: boolean }) {
   const testimonials = [
     {
       name: 'Ian J. S.',
@@ -33,10 +33,14 @@ export function Testimonials() {
   return (
     <section className="py-16 bg-neutral-100 relative overflow-hidden" id="testimonials" style={{ backgroundImage: 'linear-gradient(45deg, rgba(0, 0, 0, 0.015) 25%, transparent 25%, transparent 75%, rgba(0, 0, 0, 0.015) 75%, rgba(0, 0, 0, 0.015)), linear-gradient(45deg, rgba(0, 0, 0, 0.015) 25%, transparent 25%, transparent 75%, rgba(0, 0, 0, 0.015) 75%, rgba(0, 0, 0, 0.015))', backgroundSize: '60px 60px', backgroundPosition: '0 0, 30px 30px' }}>
       <div className="container mx-auto px-4 relative z-10">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">What Our Customers Say</h2>
-        <p className="text-center text-neutral-600 mb-12 text-lg">
-          Here are just a few reviews from our happy customers!
-        </p>
+        {!standalone && (
+          <>
+            <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">What Our Customers Say</h2>
+            <p className="text-center text-neutral-600 mb-12 text-lg">
+              Here are just a few reviews from our happy customers!
+            </p>
+          </>
+        )}
 
         <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
           {testimonials.map((testimonial, index) => (

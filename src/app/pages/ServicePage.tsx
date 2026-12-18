@@ -33,7 +33,7 @@ export function ServicePage({ service }: { service: Service }) {
                   <ol className="flex flex-wrap items-center gap-2">
                     <li><a href="/" className="hover:text-cyan-300 transition-colors">Home</a></li>
                     <li aria-hidden="true">/</li>
-                    <li><a href="/#services" className="hover:text-cyan-300 transition-colors">Services</a></li>
+                    <li><a href="/services/" className="hover:text-cyan-300 transition-colors">Services</a></li>
                     <li aria-hidden="true">/</li>
                     <li aria-current="page" className="text-white">{service.name}</li>
                   </ol>

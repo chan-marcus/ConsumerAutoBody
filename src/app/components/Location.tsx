@@ -27,7 +27,7 @@ export function Location() {
                   <a href="tel:+14152851547" className="text-cyan-600 hover:text-cyan-700 text-lg">
                     (415) 285-1547
                   </a>
-                  <p className="text-neutral-600 text-sm mt-1">Call us to schedule your appointment!</p>
+                  <p className="text-neutral-600 text-sm mt-1">Call to schedule an appointment</p>
                 </div>
               </div>
             </div>

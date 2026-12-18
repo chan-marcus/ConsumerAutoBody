@@ -2,11 +2,11 @@ import { Award, MapPin, Calendar } from 'lucide-react';
 import awardImg from '../../imports/img50-768x1024.jpg';
 import { T } from '../typeset';
 
-export function About() {
+export function About({ standalone = false }: { standalone?: boolean }) {
   return (
     <section className="py-16 bg-white relative overflow-hidden" id="about" style={{ backgroundImage: 'radial-gradient(circle at 1px 1px, rgba(6, 182, 212, 0.04) 1px, transparent 0)', backgroundSize: '40px 40px' }}>
       <div className="container mx-auto px-4 relative z-10">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">About</h2>
+        {!standalone && <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">About</h2>}
 
         <div className="max-w-4xl mx-auto">
           <div className="relative">

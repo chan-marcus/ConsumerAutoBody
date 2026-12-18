@@ -81,22 +81,22 @@ export function Header() {
           <nav className="w-full md:w-auto">
             <ul className="flex flex-wrap justify-center gap-4 md:gap-6 lg:gap-8">
               <li>
-                <a href="/#about" className="text-sm md:text-base hover:text-cyan-400 transition-colors font-medium border-b-2 border-transparent hover:border-cyan-400 pb-1">
+                <a href="/about/" className="text-sm md:text-base hover:text-cyan-400 transition-colors font-medium border-b-2 border-transparent hover:border-cyan-400 pb-1">
                   About
                 </a>
               </li>
               <li>
-                <a href="/#gallery" className="text-sm md:text-base hover:text-cyan-400 transition-colors font-medium border-b-2 border-transparent hover:border-cyan-400 pb-1">
+                <a href="/gallery/" className="text-sm md:text-base hover:text-cyan-400 transition-colors font-medium border-b-2 border-transparent hover:border-cyan-400 pb-1">
                   Gallery
                 </a>
               </li>
               <li>
-                <a href="/#services" className="text-sm md:text-base hover:text-cyan-400 transition-colors font-medium border-b-2 border-transparent hover:border-cyan-400 pb-1">
+                <a href="/services/" className="text-sm md:text-base hover:text-cyan-400 transition-colors font-medium border-b-2 border-transparent hover:border-cyan-400 pb-1">
                   Services
                 </a>
               </li>
               <li>
-                <a href="/#testimonials" className="text-sm md:text-base hover:text-cyan-400 transition-colors font-medium border-b-2 border-transparent hover:border-cyan-400 pb-1">
+                <a href="/reviews/" className="text-sm md:text-base hover:text-cyan-400 transition-colors font-medium border-b-2 border-transparent hover:border-cyan-400 pb-1">
                   Reviews
                 </a>
               </li>

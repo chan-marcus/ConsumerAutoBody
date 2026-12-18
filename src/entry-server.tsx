@@ -9,7 +9,7 @@ import { SITE_URL } from "./app/site";
 export { SITE_URL };
 
 /** Every indexable path, in sitemap order. */
-export const PATHS = ["/", ...SERVICES.map(servicePath), "/contact-us/", "/blog/", ...POSTS.map(postPath)];
+export const PATHS = ["/", "/about/", "/services/", ...SERVICES.map(servicePath), "/gallery/", "/reviews/", "/contact-us/", "/blog/", ...POSTS.map(postPath)];
 
 export function render(path: string) {
   return {

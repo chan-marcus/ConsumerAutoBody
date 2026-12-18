@@ -89,7 +89,7 @@ export function PostPage({ post }: { post: Post }) {
                       Call {BUSINESS.phoneDisplay}
                     </a>
                     <a
-                      href="/#estimate"
+                      href="/contact-us/#estimate"
                       className="inline-flex items-center border border-cyan-600 text-cyan-700 hover:bg-white transition-colors px-5 py-3 rounded-lg font-semibold whitespace-nowrap"
                     >
                       Request a free estimate

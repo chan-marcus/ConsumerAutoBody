@@ -57,6 +57,33 @@ const business = {
 
 const website = { '@type': 'WebSite', '@id': `${SITE_URL}/#website`, name: BUSINESS.name, url: `${SITE_URL}/` };
 
+const SIMPLE: Record<string, { title: string; description: string; crumb: string }> = {
+  '/about/': {
+    crumb: 'About',
+    title: 'About Us | Consumer Auto Body in San Francisco',
+    description:
+      'Consumer Auto Body has repaired cars at 923 Valencia Street in the Mission District since 2002, with ASE and I-CAR certified technicians.',
+  },
+  '/services/': {
+    crumb: 'Services',
+    title: 'Auto Body Services in San Francisco | Consumer Auto Body',
+    description:
+      'Collision repair, auto painting, dent and bumper repair, frame straightening, glass, welding and detailing at our Mission District shop.',
+  },
+  '/gallery/': {
+    crumb: 'Gallery',
+    title: 'Our Work: Auto Body Repair Photos | Consumer Auto Body',
+    description:
+      'Photos of collision repairs, paint work and restorations finished at Consumer Auto Body on Valencia Street in San Francisco.',
+  },
+  '/reviews/': {
+    crumb: 'Reviews',
+    title: 'Customer Reviews | Consumer Auto Body in San Francisco',
+    description:
+      'Read what customers say about their repairs at Consumer Auto Body in the Mission District, and leave a review of your own on Google.',
+  },
+};
+
 export function headFor(path: string): Head {
   if (path === '/') {
     return {
@@ -89,8 +116,26 @@ export function headFor(path: string): Head {
           '@type': 'BreadcrumbList',
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-            { '@type': 'ListItem', position: 2, name: 'Services', item: `${SITE_URL}/#services` },
+            { '@type': 'ListItem', position: 2, name: 'Services', item: `${SITE_URL}/services/` },
             { '@type': 'ListItem', position: 3, name: s.name, item: SITE_URL + path },
+          ],
+        },
+      ],
+    };
+  }
+  const simple = SIMPLE[path];
+  if (simple) {
+    return {
+      title: simple.title,
+      description: simple.description,
+      path,
+      schema: [
+        business,
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: simple.crumb, item: SITE_URL + path },
           ],
         },
       ],

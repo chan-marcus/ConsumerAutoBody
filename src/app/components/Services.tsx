@@ -20,16 +20,18 @@ export function ServiceCard({ service }: { service: Service }) {
   );
 }
 
-export function Services() {
+export function Services({ standalone = false }: { standalone?: boolean }) {
   return (
     <section className="py-16 bg-white relative overflow-hidden" id="services" style={{ backgroundImage: 'repeating-linear-gradient(45deg, transparent, transparent 50px, rgba(6, 182, 212, 0.03) 50px, rgba(6, 182, 212, 0.03) 52px)' }}>
       <div className="container mx-auto px-4 relative z-10">
+        {!standalone && (
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Services</h2>
           <p className="text-lg text-neutral-600 max-w-2xl mx-auto">
             <T>San Francisco's Mission District auto body shop with over 30 years of experience. No job is too big or too small, from collision repair and paint to detailing and everything in between.</T>
           </p>
         </div>
+        )}
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {SERVICES.map((service) => (
