@@ -106,7 +106,7 @@ export function Header() {
                 </a>
               </li>
               <li>
-                <a href="/#location" className="text-sm md:text-base bg-cyan-500 hover:bg-cyan-600 transition-colors px-4 py-2 rounded font-medium">
+                <a href="/contact-us/" className="text-sm md:text-base bg-cyan-500 hover:bg-cyan-600 transition-colors px-4 py-2 rounded font-medium">
                   Contact
                 </a>
               </li>

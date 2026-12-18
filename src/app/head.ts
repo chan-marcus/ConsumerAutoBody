@@ -96,6 +96,25 @@ export function headFor(path: string): Head {
       ],
     };
   }
+  if (path === '/contact-us/') {
+    return {
+      title: 'Contact Us | Consumer Auto Body in San Francisco',
+      description:
+        'Call (415) 285-1547, visit 923 Valencia Street in the Mission District, or request a free auto body estimate online. Open Monday to Friday, 8 AM to 5:30 PM.',
+      path,
+      schema: [
+        business,
+        { '@type': 'ContactPage', name: 'Contact Consumer Auto Body', url: SITE_URL + path, about: { '@id': BUSINESS_ID } },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Contact', item: SITE_URL + path },
+          ],
+        },
+      ],
+    };
+  }
   if (path === '/blog/') {
     return {
       title: 'Auto Body Tips and Advice | Consumer Auto Body',
