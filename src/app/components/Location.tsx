@@ -48,7 +48,7 @@ export function Location() {
               <ul className="space-y-2 text-neutral-700">
                 <li className="flex items-start gap-2">
                   <span className="text-cyan-600">•</span>
-                  <span>Over 30+ years of experience</span>
+                  <span>50+ years of combined experience</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-cyan-600">•</span>

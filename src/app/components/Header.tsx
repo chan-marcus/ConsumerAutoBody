@@ -74,7 +74,7 @@ export function Header() {
                 Consumer Auto Body
               </span>
             </a>
-            <p className="text-neutral-300 text-xs tracking-wide">Over 30+ Years of Excellence • Est. 2002</p>
+            <p className="text-neutral-300 text-xs tracking-wide">50+ Years Combined Experience • Est. 2002</p>
           </div>
 
           {/* Navigation */}

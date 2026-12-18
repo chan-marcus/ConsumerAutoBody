@@ -28,7 +28,7 @@ export function Services({ standalone = false }: { standalone?: boolean }) {
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Services</h2>
           <p className="text-lg text-neutral-600 max-w-2xl mx-auto">
-            <T>San Francisco's Mission District auto body shop with over 30 years of experience. No job is too big or too small, from collision repair and paint to detailing and everything in between.</T>
+            <T>San Francisco's Mission District auto body shop with over 50 years of combined experience. No job is too big or too small, from collision repair and paint to detailing and everything in between.</T>
           </p>
         </div>
         )}

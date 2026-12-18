@@ -12,6 +12,8 @@ export type Platform = 'Yelp' | 'Google';
 
 export type Review = {
   name: string;
+  /** Star rating on the platform. Only 5-star reviews are shown. */
+  stars: 1 | 2 | 3 | 4 | 5;
   platform: Platform;
   /** Shown under the name: month and year for Yelp, year for Google (Google only shows "x months ago"). */
   when: string;
@@ -29,9 +31,10 @@ export const RATINGS: { platform: Platform; rating: string; count: number; url: 
 export const reviewUrl = (p: Platform) => RATINGS.find((r) => r.platform === p)!.url;
 
 /** Newest first. The home page shows the first four. */
-export const REVIEWS: Review[] = [
+const ALL_REVIEWS: Review[] = [
   {
     name: 'Nabil C.',
+    stars: 5,
     platform: 'Yelp',
     when: 'October 2026',
     job: 'Tesla fender bender',
@@ -39,6 +42,7 @@ export const REVIEWS: Review[] = [
   },
   {
     name: 'Karim S.',
+    stars: 5,
     platform: 'Google',
     when: '2026',
     job: 'Bumper hit while parked',
@@ -46,6 +50,7 @@ export const REVIEWS: Review[] = [
   },
   {
     name: 'Peggy C.',
+    stars: 5,
     platform: 'Yelp',
     when: 'August 2026',
     job: 'Bumper repair',
@@ -53,6 +58,7 @@ export const REVIEWS: Review[] = [
   },
   {
     name: 'Kelly C.',
+    stars: 5,
     platform: 'Yelp',
     when: 'August 2026',
     job: 'Parking lot accident, insurance claim',
@@ -60,6 +66,7 @@ export const REVIEWS: Review[] = [
   },
   {
     name: 'Marta F.',
+    stars: 5,
     platform: 'Yelp',
     when: 'April 2026',
     job: 'Body damage repair',
@@ -67,6 +74,7 @@ export const REVIEWS: Review[] = [
   },
   {
     name: 'Chris R.',
+    stars: 5,
     platform: 'Yelp',
     when: 'March 2026',
     job: 'Honda Fit bumper',
@@ -74,6 +82,7 @@ export const REVIEWS: Review[] = [
   },
   {
     name: 'Jack T.',
+    stars: 5,
     platform: 'Yelp',
     when: 'September 2025',
     job: 'Matte paint scratch repair',
@@ -81,9 +90,13 @@ export const REVIEWS: Review[] = [
   },
   {
     name: 'Brooke V.',
+    stars: 5,
     platform: 'Google',
     when: '2025',
     job: 'Break-in damage',
     quote: 'They had me come in the same day.',
   },
 ];
+
+/** Only 5-star reviews are ever shown on the site. */
+export const REVIEWS = ALL_REVIEWS.filter((r) => r.stars === 5);

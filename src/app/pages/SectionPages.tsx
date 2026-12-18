@@ -28,7 +28,7 @@ export function AboutPage() {
       <PageHero
         crumb="About"
         title="About Consumer Auto Body"
-        intro="Our auto body shop on Valencia Street has been repairing cars for San Francisco drivers since 2002."
+        intro="Upfront, no-hassle estimates and careful repairs from our shop on Valencia Street, open since 2002 and run by owner Rob S."
       />
       <About standalone />
       <Certifications />
@@ -57,7 +57,7 @@ export function ServicesPage() {
       <PageHero
         crumb="Services"
         title="Auto Body Services"
-        intro="San Francisco's Mission District auto body shop with over 30 years of experience. No job is too big or too small, from collision repair and paint to detailing and everything in between."
+        intro="San Francisco's Mission District auto body shop with over 50 years of combined experience. No job is too big or too small, from collision repair and paint to detailing and everything in between."
       />
       <Services standalone />
       <Certifications />

@@ -69,7 +69,7 @@ export function ContactPage() {
                     <h2 className="font-bold text-lg mb-1">Hours</h2>
                     <p className="text-neutral-700">Monday to Friday</p>
                     <p className="text-neutral-700 whitespace-nowrap">8:00 AM to 5:30 PM</p>
-                    <p className="text-neutral-600 text-sm mt-1">Closed Saturday and Sunday</p>
+                    <p className="text-neutral-600 text-sm mt-1">Weekends by appointment only</p>
                   </div>
                 </div>
 

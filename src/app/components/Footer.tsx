@@ -30,7 +30,7 @@ export function Footer() {
             <p className="text-neutral-300 mb-4">
               Expert auto body repair<br />
               in San Francisco's Mission District.<br />
-              Over 30 years of experience serving our community.
+              50+ years of combined experience serving our community.
             </p>
             <div className="flex gap-2 text-sm text-neutral-400">
               <span>BBB A+</span>
@@ -107,7 +107,7 @@ export function Footer() {
 
         <div className="border-t border-neutral-800 pt-8 text-center text-neutral-400 text-sm">
           <p>&copy; {currentYear} Consumer Auto Body. All rights reserved.</p>
-          <p className="mt-2">Established in 2002 • Over 30 Years Experience</p>
+          <p className="mt-2">Established in 2002 • 50+ Years Combined Experience</p>
           <p className="mt-4"><ContyntCredit /></p>
         </div>
       </div>

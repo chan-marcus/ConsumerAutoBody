@@ -28,8 +28,8 @@ export function Hero() {
               </span>
             </h1>
             <p className="text-xl mb-6 text-cyan-300 text-center">
-              Located in the Mission District with over 30 years
-              of experience
+              Located in the Mission District with over 50 years
+              of combined experience
             </p>
             <ul className="space-y-3 inline-block text-left">
               <li className="flex items-center gap-3">
