@@ -5,6 +5,7 @@ import { SERVICES, servicePath } from './services';
 import { POSTS, postPath } from './posts';
 
 export type Head = {
+  /** The page part only; renderHead puts the business name first. */
   title: string;
   description: string;
   path: string;
@@ -60,25 +61,25 @@ const website = { '@type': 'WebSite', '@id': `${SITE_URL}/#website`, name: BUSIN
 const SIMPLE: Record<string, { title: string; description: string; crumb: string }> = {
   '/about/': {
     crumb: 'About',
-    title: 'About Us | Consumer Auto Body in San Francisco',
+    title: 'About Us',
     description:
       'Consumer Auto Body has repaired cars at 923 Valencia Street in the Mission District since 2002, with ASE and I-CAR certified technicians.',
   },
   '/services/': {
     crumb: 'Services',
-    title: 'Auto Body Services in San Francisco | Consumer Auto Body',
+    title: 'Auto Body Services in San Francisco',
     description:
       'Collision repair, auto painting, dent and bumper repair, frame straightening, glass, welding and detailing at our Mission District shop.',
   },
   '/gallery/': {
     crumb: 'Gallery',
-    title: 'Our Work: Auto Body Repair Photos | Consumer Auto Body',
+    title: 'Our Work: Auto Body Repair Photos',
     description:
       'Photos of collision repairs, paint work and restorations finished at Consumer Auto Body on Valencia Street in San Francisco.',
   },
   '/reviews/': {
     crumb: 'Reviews',
-    title: 'Customer Reviews | Consumer Auto Body in San Francisco',
+    title: 'Customer Reviews',
     description:
       'Read what customers say about their repairs at Consumer Auto Body in the Mission District, and leave a review of your own on Google.',
   },
@@ -87,7 +88,7 @@ const SIMPLE: Record<string, { title: string; description: string; crumb: string
 export function headFor(path: string): Head {
   if (path === '/') {
     return {
-      title: 'Auto Body Shop in San Francisco | Consumer Auto Body',
+      title: 'Auto Body Shop in San Francisco',
       description:
         "Consumer Auto Body at 923 Valencia Street in San Francisco's Mission District: collision repair, painting, dents, frames and bumpers. Free estimates.",
       path,
@@ -143,7 +144,7 @@ export function headFor(path: string): Head {
   }
   if (path === '/contact-us/') {
     return {
-      title: 'Contact Us | Consumer Auto Body in San Francisco',
+      title: 'Contact Us',
       description:
         'Call (415) 285-1547, visit 923 Valencia Street in the Mission District, or request a free auto body estimate online. Open Monday to Friday, 8 AM to 5:30 PM.',
       path,
@@ -162,7 +163,7 @@ export function headFor(path: string): Head {
   }
   if (path === '/blog/') {
     return {
-      title: 'Auto Body Tips and Advice | Consumer Auto Body',
+      title: 'Auto Body Tips and Advice',
       description:
         'Straight answers about accidents, insurance claims, break-ins and car repairs in San Francisco, from Consumer Auto Body in the Mission District.',
       path,
@@ -211,7 +212,7 @@ export function headFor(path: string): Head {
     };
   }
   return {
-    title: 'Page Not Found | Consumer Auto Body',
+    title: 'Page Not Found',
     description: 'That page doesn’t exist. Find our services, address and phone number on the Consumer Auto Body home page.',
     path,
     noindex: true,
@@ -223,13 +224,14 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').repl
 
 export function renderHead(h: Head): string {
   const url = SITE_URL + h.path;
+  const title = `${BUSINESS.name} | ${h.title}`;
   const tags = [
-    `<title>${esc(h.title)}</title>`,
+    `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(h.description)}" />`,
     h.noindex ? '<meta name="robots" content="noindex" />' : `<link rel="canonical" href="${url}" />`,
     `<meta property="og:type" content="${h.ogType ?? 'website'}" />`,
     `<meta property="og:site_name" content="${BUSINESS.name}" />`,
-    `<meta property="og:title" content="${esc(h.title)}" />`,
+    `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(h.description)}" />`,
     h.noindex ? '' : `<meta property="og:url" content="${url}" />`,
     `<meta property="og:image" content="${SITE_URL}/og-image.jpg" />`,

@@ -33,7 +33,7 @@ export const SERVICES: Service[] = [
     name: 'Collision Repair',
     icon: Car,
     card: 'From fender-benders to major collision damage, our ASE-certified technicians do the work and deal with your insurance company.',
-    title: 'Collision Repair in San Francisco | Consumer Auto Body',
+    title: 'Collision Repair in San Francisco',
     description:
       "Collision repair at 923 Valencia Street in San Francisco's Mission District. ASE and I-CAR certified technicians, all insurance companies, free estimates.",
     h1: 'Collision Repair in San Francisco',
@@ -90,7 +90,7 @@ export const SERVICES: Service[] = [
     name: 'Auto Painting',
     icon: Paintbrush,
     card: 'PPG waterborne paint and EPA-approved spray booths give one panel or a full respray a factory color match.',
-    title: 'Auto Painting & Refinishing in SF | Consumer Auto Body',
+    title: 'Auto Painting & Refinishing in SF',
     description:
       'Car painting in San Francisco with PPG waterborne paint in EPA-approved spray booths. One panel or a full respray, matched to your car. Free estimates.',
     h1: 'Auto Painting and Refinishing in San Francisco',
@@ -145,7 +145,7 @@ export const SERVICES: Service[] = [
     name: 'Auto Detailing',
     icon: Sparkles,
     card: 'A hand wash, clay bar and wax outside, with shampooed carpets and conditioned leather inside.',
-    title: 'Auto Detailing in San Francisco | Consumer Auto Body',
+    title: 'Auto Detailing in San Francisco',
     description:
       'Full-service car detailing in the Mission District: hand wash, clay bar, wax, carpet shampoo and leather conditioning. Call (415) 285-1547.',
     h1: 'Auto Detailing in San Francisco',
@@ -197,7 +197,7 @@ export const SERVICES: Service[] = [
     name: 'Frame Repair',
     icon: Frame,
     card: 'Computerized measuring brings a bent frame back to factory specs so your car drives straight again.',
-    title: 'Frame Straightening in San Francisco | Consumer Auto Body',
+    title: 'Frame Straightening in San Francisco',
     description:
       'Frame straightening in San Francisco with computerized measuring. We bring bent frames and unibodies back to factory specs. Free estimates.',
     h1: 'Frame Straightening in San Francisco',
@@ -249,7 +249,7 @@ export const SERVICES: Service[] = [
     name: 'Auto Glass',
     icon: GlassWater,
     card: 'Windshield chips repaired, often in under an hour, and OEM-quality glass sealed against leaks and wind noise.',
-    title: 'Windshield & Auto Glass Repair in SF | Consumer Auto Body',
+    title: 'Windshield & Auto Glass Repair in SF',
     description:
       'Windshield chip repair, often in under an hour, and auto glass replacement in San Francisco. OEM-quality glass, sealed against leaks and wind noise.',
     h1: 'Windshield and Auto Glass Repair in San Francisco',
@@ -296,7 +296,7 @@ export const SERVICES: Service[] = [
     name: 'Welding',
     icon: Zap,
     card: 'Chassis repairs, panel fabrication and rust cut out and welded in new, then ground flush and sealed.',
-    title: 'Auto Body Welding & Rust Repair in SF | Consumer Auto Body',
+    title: 'Auto Body Welding & Rust Repair in SF',
     description:
       'Chassis welding, panel fabrication and rust repair in San Francisco. Rusted metal is cut out, new metal welded in, then ground flush and sealed.',
     h1: 'Auto Body Welding and Rust Repair in San Francisco',
@@ -343,7 +343,7 @@ export const SERVICES: Service[] = [
     name: 'Dent Repair',
     icon: CircleDot,
     card: 'Parking lot dings and collision dents worked back into shape, often without touching your factory paint.',
-    title: 'Dent Repair in San Francisco | Consumer Auto Body',
+    title: 'Dent Repair in San Francisco',
     description:
       'Dent removal in San Francisco, from parking lot dings to collision dents. Many are fixed without touching the factory paint. Free estimates.',
     h1: 'Dent Repair in San Francisco',
@@ -390,7 +390,7 @@ export const SERVICES: Service[] = [
     name: 'Bumper Repair',
     icon: Shield,
     card: 'Cracked, scraped or loose bumpers repaired or replaced, with the paint blended so the repair disappears.',
-    title: 'Bumper Repair in San Francisco | Consumer Auto Body',
+    title: 'Bumper Repair in San Francisco',
     description:
       'Cracked, scraped or loose bumper? We repair what can be saved, replace what can’t and blend the paint to match. Mission District, free estimates.',
     h1: 'Bumper Repair in San Francisco',
