@@ -4,8 +4,8 @@
 // reviewer's name as it appears on Yelp or Google (last name shortened to an
 // initial). Each card links to the full review on the platform, since the
 // words belong to the reviewer. To refresh: sort each profile by newest,
-// pick reviews with written text, keep each quote under about 15 words, and
-// update RATINGS with the totals shown on the profile.
+// pick 5-star reviews with written text and keep each quote under about
+// 15 words. The site doesn't show overall rating numbers or review counts.
 import { BUSINESS } from './site';
 
 export type Platform = 'Yelp' | 'Google';
@@ -22,13 +22,13 @@ export type Review = {
   quote: string;
 };
 
-/** Ratings as shown on each profile. Checked December 18, 2026. */
-export const RATINGS: { platform: Platform; rating: string; count: number; url: string }[] = [
-  { platform: 'Yelp', rating: '4.8', count: 140, url: `${BUSINESS.yelpUrl}?sort_by=date_desc` },
-  { platform: 'Google', rating: '4.5', count: 29, url: BUSINESS.googleUrl },
-];
+/** Where each platform's reviews live, newest first where the platform allows. */
+const PROFILE_URLS: Record<Platform, string> = {
+  Yelp: `${BUSINESS.yelpUrl}?sort_by=date_desc`,
+  Google: BUSINESS.googleUrl,
+};
 
-export const reviewUrl = (p: Platform) => RATINGS.find((r) => r.platform === p)!.url;
+export const reviewUrl = (p: Platform) => PROFILE_URLS[p];
 
 /** Newest first. The home page shows the first four. */
 const ALL_REVIEWS: Review[] = [

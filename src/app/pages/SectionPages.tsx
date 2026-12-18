@@ -8,9 +8,6 @@ import { Gallery } from '../components/Gallery';
 import { Services } from '../components/Services';
 import { Certifications } from '../components/Certifications';
 import { Testimonials } from '../components/Testimonials';
-import { RATINGS } from '../reviews';
-
-const [yelp, google] = RATINGS;
 
 function Shell({ children }: { children: ReactNode }) {
   return (
@@ -72,7 +69,7 @@ export function ReviewsPage() {
       <PageHero
         crumb="Reviews"
         title="Customer Reviews"
-        intro={`Consumer Auto Body is rated ${yelp.rating} stars on Yelp and ${google.rating} stars on Google. Here is what recent customers said about their repairs.`}
+        intro="Here is what recent customers said about their repairs at Consumer Auto Body, in their own words from Yelp and Google."
       />
       <Testimonials standalone />
       <PageCta />

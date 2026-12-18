@@ -3,7 +3,6 @@
 import { BUSINESS, SITE_URL } from './site';
 import { SERVICES, servicePath } from './services';
 import { POSTS, postPath } from './posts';
-import { RATINGS } from './reviews';
 
 export type Head = {
   /** The page part only; renderHead puts the business name first. */
@@ -81,7 +80,8 @@ const SIMPLE: Record<string, { title: string; description: string; crumb: string
   '/reviews/': {
     crumb: 'Reviews',
     title: 'Customer Reviews',
-    description: `Rated ${RATINGS[0].rating} stars on Yelp and ${RATINGS[1].rating} on Google. Read what recent customers say about their repairs at our Mission District shop.`,
+    description:
+      'Read what recent customers say on Yelp and Google about their repairs at Consumer Auto Body in the Mission District.',
   },
 };
 

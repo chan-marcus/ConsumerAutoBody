@@ -1,6 +1,6 @@
 import { Star, Quote, ArrowRight } from 'lucide-react';
 import { BUSINESS } from '../site';
-import { RATINGS, REVIEWS, reviewUrl } from '../reviews';
+import { REVIEWS, reviewUrl } from '../reviews';
 import { T } from '../typeset';
 
 function Stars({ size = 'w-5 h-5' }: { size?: string }) {
@@ -20,30 +20,9 @@ export function Testimonials({ standalone = false }: { standalone?: boolean }) {
     <section className="py-16 bg-neutral-100 relative overflow-hidden" id="testimonials" style={{ backgroundImage: 'linear-gradient(45deg, rgba(0, 0, 0, 0.015) 25%, transparent 25%, transparent 75%, rgba(0, 0, 0, 0.015) 75%, rgba(0, 0, 0, 0.015)), linear-gradient(45deg, rgba(0, 0, 0, 0.015) 25%, transparent 25%, transparent 75%, rgba(0, 0, 0, 0.015) 75%, rgba(0, 0, 0, 0.015))', backgroundSize: '60px 60px', backgroundPosition: '0 0, 30px 30px' }}>
       <div className="container mx-auto px-4 relative z-10">
         {!standalone && (
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-10">What Our Customers Say</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">What Our Customers Say</h2>
         )}
 
-        {/* Ratings as shown on each profile */}
-        <div className="grid sm:grid-cols-2 gap-4 max-w-2xl mx-auto mb-10">
-          {RATINGS.map((r) => (
-            <a
-              key={r.platform}
-              href={r.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-between gap-4 bg-white rounded-lg shadow-md px-6 py-4 hover:shadow-lg transition-shadow"
-            >
-              <div>
-                <p className="font-bold text-neutral-900">{r.platform}</p>
-                <p className="text-sm text-neutral-500 whitespace-nowrap">{r.count} reviews</p>
-              </div>
-              <div className="flex items-center gap-3">
-                <span className="text-3xl font-bold text-neutral-900">{r.rating}</span>
-                <Star className="w-7 h-7 text-yellow-500 fill-yellow-500" aria-label="stars" />
-              </div>
-            </a>
-          ))}
-        </div>
 
         <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
           {reviews.map((r) => (
