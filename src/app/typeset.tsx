@@ -31,6 +31,7 @@ const NAMES = [
   'San Francisco',
   'Mission District',
   'Valencia Street',
+  'San Francisco Police Department',
   'Bay Area',
   'Noe Valley',
   'Bernal Heights',

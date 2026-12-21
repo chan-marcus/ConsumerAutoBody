@@ -461,6 +461,205 @@ export const POSTS: Post[] = [
       ],
     ],
   },
+  {
+    slug: 'frame-straightening-cost',
+    title: 'Frame Straightening Cost: What Affects the Price',
+    description:
+      'No two frame repairs cost the same. What drives the price of frame straightening, what a written estimate should show, and when insurance pays for it.',
+    h1: 'What Affects the Cost of Frame Straightening',
+    card: 'Why frame repair prices vary so much, and what to look for in the estimate.',
+    date: '2026-12-21',
+    lead: 'Frame straightening is priced by the damage, so an honest number starts with measuring the car. These are the things that move the price up or down.',
+    sections: [
+      {
+        heading: 'Why nobody can quote it over the phone',
+        body: [
+          'Frame damage is hard to judge by eye. A car can look fine from the outside and still be pushed out of shape underneath, and one with an ugly bumper can turn out to have a straight frame.',
+          'The shop has to measure first. A computerized system compares set points on your car with the factory dimensions and shows how far each one has moved. Those readings decide how much work the job needs.',
+        ],
+      },
+      {
+        heading: 'What moves the price',
+        body: ['Once the car has been measured, a few things account for most of the difference between one frame repair and another:'],
+        list: [
+          'How far it moved: a small shift in one spot takes less setup and fewer pulls than damage that runs through several sections.',
+          'Where it bent: some areas are easy to reach, and others mean taking out the interior, suspension or engine parts first.',
+          'How the car is built: most cars have a unibody, where the frame and body are one structure, while many trucks have a separate frame.',
+          'What the metal allows: some parts can be pulled straight, and others have to be cut out and replaced under the carmaker’s repair procedures.',
+          'What else was hit: suspension parts, body panels, paint and an alignment often belong to the same repair.',
+        ],
+      },
+      {
+        heading: 'What the estimate should show',
+        body: [
+          'In California, a shop has to give you a written estimate for parts and labor before it starts work, and it needs your approval before it charges more than that amount. On a frame job, look for separate lines for setup and measuring, for the straightening itself, and for any structural parts being replaced.',
+          'Ask for the measurements too. A printout from before the repair shows why the work is needed, and one from after shows that the car is back within the factory’s limits. If two estimates are far apart, compare the frame hours first.',
+        ],
+      },
+      {
+        heading: 'When insurance pays',
+        body: [
+          'If another driver caused the damage, their liability coverage should pay for the repair, up to its limit. If you caused it, or can’t find the other driver, your own collision coverage usually applies after your deductible.',
+          'Frame damage is often found after the car comes apart, so the first estimate may grow. The shop sends the added work to the adjuster as a supplement, with photos and measurements. If the total gets close to what the car is worth, the insurer may decide to total it instead.',
+        ],
+      },
+      {
+        heading: 'Is it worth fixing?',
+        body: [
+          'Compare the full repair, including paint and suspension, with what the car would sell for in good condition. Then think about how long you plan to keep it.',
+          'Putting it off has a cost of its own. A bent frame can wear out tires, make the car pull to one side, and change how it protects you in another crash. We measure frames at our shop on Valencia Street, and the estimate is free.',
+        ],
+      },
+    ],
+    services: ['frame-straightening', 'collision-repair'],
+    sources: [
+      [
+        'California Business and Professions Code section 9884.9',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=9884.9',
+      ],
+    ],
+  },
+  {
+    slug: 'scraped-car-on-wall-how-to-report',
+    title: 'Scraped Your Car on a Wall? How to Report It',
+    description:
+      'Scraped a wall, a pole or a garage pillar? Who you have to tell in California, when the police or the DMV need to know, and how the repair works.',
+    h1: 'How to Report a Car Scraped on a Wall or Pole',
+    card: 'Who you have to tell after scraping a wall, a pole or a parked car.',
+    date: '2026-12-21',
+    lead: 'Tight garages and narrow driveways catch a lot of San Francisco drivers. Whether you have to report a scrape depends on whose property it was and whether you damaged it.',
+    sections: [
+      {
+        heading: 'If it was your own wall',
+        body: [
+          'When you scrape your own garage and nobody is hurt, there’s no one to notify. You don’t need a police report, and the DMV doesn’t ask for one when the only damage off the street is to the driver’s or owner’s own property.',
+          'If you rent, the wall belongs to your landlord, so treat it as someone else’s property. If you live in a condo, a shared garage usually belongs to the association.',
+        ],
+      },
+      {
+        heading: 'If it belongs to someone else',
+        body: ['California Vehicle Code section 20002 covers a crash that only damages property, and that includes walls, fences, poles and parked cars. If you damaged something, the law asks you to:'],
+        steps: [
+          ['Stop right away.', 'Pull over at the nearest spot that’s safe and out of traffic. Moving the car doesn’t affect who was at fault.'],
+          ['Find the owner.', 'Give them your name and address, and the car owner’s if that’s someone else. Show your license and registration if they ask.'],
+          ['Leave a note if you can’t.', 'Put it where it’s easy to see, with the same names and addresses and a short account of what happened.'],
+          ['Tell the police.', 'If you left a note, you also have to notify the police without unnecessary delay. In San Francisco, call 415-553-0123 or go to a station.'],
+        ],
+        after: [
+          'Driving off without doing this is a misdemeanor, with a fine of up to $1,000, up to six months in jail, or both. In a parking garage, tell the attendant or call the number on the posted sign.',
+        ],
+      },
+      {
+        heading: 'When the DMV needs to know',
+        body: [
+          'You have 10 days to file an SR-1 form with the DMV if anyone was hurt, or if one person’s property has more than $1,000 in damage. The form is separate from a police report or an insurance claim, and it’s required no matter who was at fault.',
+          'A light scuff on concrete may not come close. A bent gate, a broken garage door or a crushed fender on a parked car can pass that amount quickly.',
+        ],
+      },
+      {
+        heading: 'Should you tell your insurer?',
+        body: [
+          'If you damaged someone else’s property, yes. Your liability coverage is there to pay for it, and most policies ask you to report an accident promptly, even a small one.',
+          'If the only damage is to your own car, it’s your choice whether to file. Collision coverage is the part that applies when you hit a wall or a pole. Get an estimate first, then compare it with your deductible and what a claim might do to your premium.',
+        ],
+      },
+      {
+        heading: 'What the repair involves',
+        body: [
+          'Run a fingernail across the scrape once the car is clean. If it’s smooth, it may be paint from the wall sitting on top of your clear coat, and polishing can often take it off. If your nail catches, the scratch goes deeper and the panel probably needs paint.',
+          'Look for dents, loose trim and a bumper that no longer lines up. Bare metal should be sealed soon, because it starts to rust. Bring the car by 923 Valencia Street on a weekday and we’ll tell you what it needs, with a free estimate.',
+        ],
+      },
+    ],
+    services: ['dent-repair', 'auto-painting', 'bumper-repair'],
+    sources: [
+      [
+        'California Vehicle Code section 20002',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=20002',
+      ],
+      [
+        'California Vehicle Code section 16000',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16000',
+      ],
+      [
+        'California Vehicle Code section 16000.1',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16000.1',
+      ],
+      ['San Francisco Police Department: police reports', 'https://www.sanfranciscopolice.org/get-service/police-reports'],
+    ],
+  },
+  {
+    slug: 'hit-and-run-san-francisco',
+    title: 'Hit and Run in San Francisco: What to Do',
+    description:
+      'Someone hit your car in San Francisco and drove off? How to report it to the SFPD, which coverage pays, and why a license plate number matters so much.',
+    h1: 'Hit and Run in San Francisco: What to Do Next',
+    card: 'How to report it, which coverage pays, and why the plate number matters.',
+    date: '2026-12-21',
+    lead: 'You come back to a crushed fender and no note, or the other driver takes off before you can get a name. What you do in the first day decides who ends up paying for the repair.',
+    sections: [
+      {
+        heading: 'Do these first',
+        steps: [
+          ['Check for injuries.', 'Call 911 if anyone is hurt or the driver is still a danger to people nearby. Don’t follow them.'],
+          ['Write down the plate.', 'Even part of it helps. Add the make, the color, any damage you saw and which way the car went.'],
+          ['Take photos.', 'Get the damage up close, the whole car, the street signs, and any paint or broken parts left behind.'],
+          ['Look for cameras.', 'Ask nearby shops and neighbors the same day, since many systems record over old video within days.'],
+          ['Find witnesses.', 'Get a name and a phone number from anyone who saw it happen.'],
+        ],
+      },
+      {
+        heading: 'How to report it to the SFPD',
+        body: [
+          'San Francisco takes some police reports online, but not for traffic collisions or hit and runs. Go to the nearest police station, or call the non-emergency line at 415-553-0123.',
+          'Bring your photos, your registration and whatever you have on the other car. Ask for the report number before you leave, because your insurer will want it.',
+          'You also have 10 days to file an SR-1 form with the DMV if anyone was hurt or if one person’s property has more than $1,000 in damage. That applies even when the other driver is unknown.',
+        ],
+      },
+      {
+        heading: 'Which coverage pays',
+        body: ['With no other driver to bill, the repair usually goes through your own policy. Look for these on your declarations page:'],
+        list: [
+          'Collision coverage pays for the repair after your deductible, whether or not the driver is ever found.',
+          'A collision deductible waiver can cover that deductible when an uninsured driver hits you.',
+          'Uninsured motorist property damage is for people without collision coverage, and it pays up to $3,500 or the car’s value, whichever is less.',
+        ],
+        after: [
+          'The last two come with conditions. Under section 11580.26 of the California Insurance Code, the other car has to have touched yours, and either the driver, the owner or the license plate has to be identified. You also have to report the accident to your insurer within 10 business days.',
+        ],
+      },
+      {
+        heading: 'Why the plate number matters',
+        body: [
+          'A plate can lead to the owner and their insurance company. If they’re insured, their liability coverage should pay for your repair, and you may not owe a deductible at all.',
+          'Without one, collision coverage is often the only thing left. If you don’t carry it, you’d pay for the repair yourself. California also bars insurers from raising your premium over an accident that wasn’t your fault, so don’t let that stop you from reporting it.',
+        ],
+      },
+      {
+        heading: 'Before you repair the car',
+        body: [
+          'Leave the damage alone until your insurer has photos or has seen the car. Paint transfer and broken pieces can help match it to the other vehicle, so keep any parts you picked up.',
+          'If a light is out, a tire is rubbing or a panel is hanging loose, don’t drive it until that’s fixed. We work with all insurance companies and give free estimates at 923 Valencia Street, Monday through Friday from 8:00 AM to 5:30 PM.',
+        ],
+      },
+    ],
+    services: ['collision-repair', 'bumper-repair', 'dent-repair'],
+    sources: [
+      ['San Francisco Police Department: police reports', 'https://www.sanfranciscopolice.org/get-service/police-reports'],
+      [
+        'California Vehicle Code section 16000',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16000',
+      ],
+      [
+        'California Insurance Code section 11580.26',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.26',
+      ],
+      [
+        'California Insurance Code section 491',
+        'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=491',
+      ],
+    ],
+  },
 ];
 
 export const postPath = (p: Post) => `/blog/${p.slug}/`;
