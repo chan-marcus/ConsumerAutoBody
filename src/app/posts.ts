@@ -31,7 +31,7 @@ export const POSTS: Post[] = [
     description:
       'No. California Insurance Code section 758.5 lets you pick the body shop after an accident. What the law says, and what to do when estimates differ.',
     h1: 'Can Your Insurance Company Choose Your Body Shop in California?',
-    card: 'No. California law lets you pick the shop, on your own claim or the other driver’s.',
+    card: 'No. The shop is your choice, even on the other driver’s claim.',
     date: '2026-10-26',
     lead: 'No. California law lets you take your car to the shop you choose after an accident, whether the claim is on your policy or the other driver’s. Here’s what the law says, and how to use it when you file a claim.',
     sections: [
